@@ -1,16 +1,15 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap');
 
 
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 html {
-   scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 body,
@@ -201,8 +200,9 @@ ul {
   transition: all 0.3s ease;
 }
 .btn-outline {
-  margin-left: 15px;
+    margin-left: 15px;
 }
+
 
 .button:hover,
 .btn-outline:hover {
@@ -484,6 +484,45 @@ ul {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .skills-section {
   position: relative;
   min-height: 100vh;
@@ -494,7 +533,7 @@ ul {
   background:
     radial-gradient(
       circle at 75% 15%,
-      rgba(18, 32, 164, 0.8),
+      rgba(54, 47, 135, 0.8),
       transparent 40%
     ),
     radial-gradient(
@@ -505,7 +544,7 @@ ul {
     linear-gradient(
       135deg,
       #10052f 0%,
-      #51566c 50%,
+      #260078 50%,
       #08051d 100%
     );
 }
@@ -562,8 +601,8 @@ ul {
   padding: 32px 28px;
   background: linear-gradient(
     145deg,
-    rgba(7, 11, 224, 0.88),
-    rgba(4, 9, 137, 0.75) 60%,
+    rgba(45, 46, 137, 0.88),
+    rgba(20, 18, 112, 0.75) 60%,
     rgba(20, 16, 131, 0.95)
   );
 
