@@ -368,7 +368,7 @@ ul {
 /* =========================
     RESPONSIVE DESIGN
 ========================= */
-@media screen and (max-width: 1024) {
+@media screen and (max-width: 1024px) {
   .nav{
     height: 3.75rem;
   }
