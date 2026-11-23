@@ -11,6 +11,8 @@ function Portfolio() {
         <ul className="work-list">
             <li className="work-item active-work">All</li>
 
+            <li className="work-item active-work">Recent Projects</li>
+
         </ul>
 
         <div className="work-container grid">
