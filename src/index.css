@@ -365,9 +365,7 @@ ul {
 
 
 
-/* =========================
-    RESPONSIVE DESIGN
-========================= */
+/* RESPONSIVE DESIGN */
 @media screen and (max-width: 1024px) {
   .nav{
     height: 3.75rem;
@@ -483,46 +481,6 @@ ul {
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .skills-section {
   position: relative;
   min-height: 100vh;
@@ -533,7 +491,7 @@ ul {
   background:
     radial-gradient(
       circle at 75% 15%,
-      rgba(54, 47, 135, 0.8),
+      rgba(42, 14, 165, 0.12),
       transparent 40%
     ),
     radial-gradient(
@@ -559,7 +517,7 @@ ul {
   width: 350px;
   height: 350px;
   border-radius: 50%;
-  background: #bd00ff;
+  background: #000ed7;
   filter: blur(150px);
   opacity: 0.25;
   pointer-events: none;
@@ -619,7 +577,7 @@ ul {
 
 .skill-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(255, 255, 255, 0.45);
+  border-color: #c9ab92;
   box-shadow: 0 15px 40px rgba(150, 50, 255, 0.25);
 }
 
@@ -649,7 +607,7 @@ ul {
 ================================ */
 
 .skill-icons {
-  display: grid;
+  display: flex;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   align-items: center;
   justify-items: center;
@@ -662,14 +620,11 @@ ul {
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: 100%;
   min-width: 0;
   min-height: 55px;
-
   color: #ffffff;
   font-size: 48px;
-
   cursor: pointer;
 
   transition:
@@ -796,6 +751,38 @@ ul {
   }
 }
 
+
+
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-section {
+    padding: 70px 0;
+  }
+
+  .skills-heading {
+    font-size: 1.5rem;
+    margin-bottom: 35px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card {
+    padding: 30px 20px;
+  }
+
+  .skill-icons i {
+    font-size: 2.5rem;
+  }
+}
 /* ================================
    MOBILE PHONES
 ================================ */
