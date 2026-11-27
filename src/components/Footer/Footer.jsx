@@ -1,7 +1,7 @@
 import React from 'react'
 
 function Footer() {
-  return (
+    return (
     <footer className='footer'>
         <div className='footer-container container'>
             <div className="footer-social">
@@ -9,7 +9,7 @@ function Footer() {
                 href="https://www.linkedin.com/in/mahlet-tesfaye-a4a826288"
                 target="_blank"
                 rel="noreferrer"
-                className="home-social-link"
+                className="footer-link"
                 aria-label="LinkedIn"
             >
             <i className="fa-brands fa-linkedin"></i>
@@ -19,7 +19,7 @@ function Footer() {
             href="https://github.com/Mahletesfaye"
                 target="_blank"
                 rel="noreferrer"
-                className="home-social-link"
+                className="footer-link"
                 aria-label="GitHub"
             >
                 <i className="fa-brands fa-github"></i>
@@ -29,7 +29,7 @@ function Footer() {
             href="https://www.instagram.com/mahllet_t"
                 target="_blank"
                 rel="noreferrer"
-                className="home-social-link"
+                className="footer-link"
                 aria-label="Instagram"
             >
                 <i className="fa-brands fa-instagram"></i>
@@ -37,7 +37,7 @@ function Footer() {
             </div>
         </div>
     </footer>
-  )
+    )
 }
 
 export default Footer
