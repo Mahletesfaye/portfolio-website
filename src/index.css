@@ -10,10 +10,6 @@
 html {
   scroll-behavior: smooth;
 }
-html {
-  scroll-behavior: smooth;
-}
-
 body,
 button,
 input,
@@ -89,6 +85,7 @@ body {
 .nav-link,
 .change-theme {
   color: #ffffff;
+  cursor: pointer;
 }
 
 .nav-link {
@@ -100,6 +97,7 @@ body {
 }
 
 .nav-btns {
+  align-items: center;
   gap: 1rem;
 }
 
@@ -1522,6 +1520,5 @@ ul {
 }
 .footer-copyright span {
   color: #000ed7;
-
-
 }
+
