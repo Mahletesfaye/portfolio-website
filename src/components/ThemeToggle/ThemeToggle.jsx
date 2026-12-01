@@ -10,10 +10,8 @@ function ThemeToggle() {
   useEffect(() => {
     if (theme === "light") {
       document.body.classList.add("light-theme");
-      document.classList.add("fa-solid fa-sun");
-      document.body.classList.add("light-theme");
     } else {
-      document.body.classList.remove("");
+      document.body.classList.remove("light-theme");
     }
   }, [theme]);
 
