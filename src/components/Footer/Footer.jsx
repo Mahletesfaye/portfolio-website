@@ -35,6 +35,9 @@ function Footer() {
                 <i className="fa-brands fa-instagram"></i>
             </a>
             </div>
+            <p className="footer-copyright"> &copy 2024 <span>Mahlet</span>. All rights reserved.
+            </p>
+            <p className="footer-copyright">Developed by <span>Mahlet Tesfaye</span> </p>
         </div>
     </footer>
     )
