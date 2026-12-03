@@ -21,7 +21,7 @@ function HomeSection() {
             View Projects
           </a>
           <a href="assets/Mahlet-CV.pdf" className="btn btn-outline" download>
-                            <i class="fa-solid fa-download"></i>
+                            <i className="fa-solid fa-download"></i>
                             Download CV
                         </a>
         </div>
