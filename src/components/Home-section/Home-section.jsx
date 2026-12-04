@@ -20,7 +20,7 @@ function HomeSection() {
           <a href="#portfolio" className="button">
             View Projects
           </a>
-          <a href="assets/Mahlet-CV.pdf" className="btn btn-outline" download>
+          <a href="/src/assets/Mahlet-CV.pdf" className="btn btn-outline" download>
                             <i className="fa-solid fa-download"></i>
                             Download CV
                         </a>
