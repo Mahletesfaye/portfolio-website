@@ -1,5 +1,5 @@
 
-name: Portfolio Deployment
+name: pages-build-deployment
 
 run-name: ${{ github.event.head_commit.message }}
 
