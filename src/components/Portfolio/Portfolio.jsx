@@ -1,68 +1,131 @@
+
 import React from 'react';
 
 function Portfolio() {
+    const projects = [
+        {
+            category: "Web Development",
+            title: "Mealio Food Delivery",
+            description:
+                "A modern food delivery platform featuring restaurant browsing, food categories, shopping cart functionality, and a seamless ordering experience.",
+            image: "/assets/mealio.png",
+            github: "YOUR_MEALIO_GITHUB_LINK",
+            demo: "#",
+            technologies: ["React", "CSS", "JavaScript"]
+        },
+        {
+            category: "Frontend Development",
+            title: "Netflix Clone",
+            description:
+                "A movie streaming interface built with React, featuring dynamic movie and TV show browsing, API integration, and interactive movie previews.",
+            image: "/assets/netflix.png",
+            github: "YOUR_NETFLIX_GITHUB_LINK",
+            demo: "#",
+            technologies: ["React", "TMDB API", "CSS"]
+        },
+        {
+            category: "Web Development",
+            title: "Amazon Clone",
+            description:
+                "An e-commerce frontend inspired by Amazon, featuring product categories, navigation, shopping cart interface, and product browsing.",
+            image: "/assets/amazon.png",
+            github: "YOUR_AMAZON_GITHUB_LINK",
+            demo: "#",
+            technologies: ["React", "CSS", "JavaScript"]
+        }
+    ];
+
     return (
-    <section className="work section" id="portfolio">
+        <section className="work section" id="portfolio">
 
-        <h2 className="section-title">My Work</h2>
+            <div className="container">
 
-        <div className="container">
+                <div className="work-heading">
+                    <span className="work-subtitle">MY PORTFOLIO</span>
+                    <h2 className="section-title">
+                        Featured <span>Projects</span>
+                    </h2>
+                    <p className="work-intro">
+                        Explore some of my recent projects, where I
+                        turn ideas into functional and creative
+                        digital experiences.
+                    </p>
+                </div>
 
-        <ul className="work-list">
-            <li className="work-item active-work">All</li>
+                <div className="work-filters">
+                    <button className="work-filter active-filter">
+                        All Projects
+                    </button>
+                    <button className="work-filter">
+                        Web Development
+                    </button>
+                    <button className="work-filter">
+                        React Projects
+                    </button>
+                </div>
 
-            <li className="work-item active-work">Recent Projects</li>
+                <div className="work-container">
 
-        </ul>
+                    {projects.map((project, index) => (
+                        <article className="work-card" key={index}>
 
-        <div className="work-container grid">
-            <article className="work-card">
-            <img
-                src="/assets/mealio.png"
-                alt="Mealio Food Delivery Project"
-                className="work-img"
-            />
-            <h4 className="work-category">
-                Web Development
-            </h4>
-            <h3 className="work-title">
-                Mealio Food Delivery
-            </h3>
-            <p className="work-description">
-                Mealio is a modern, responsive food delivery website
-                built with HTML, CSS, and JavaScript. It features
-                an intuitive interface, restaurant browsing,
-                a shopping cart, and a seamless ordering experience.
-            </p>
-            <a href="YOUR_GITHUB_PROJECT_LINK" className="work-link">
-                View Project
-                <i className="fa-solid fa-arrow-right work-icon"></i>
-            </a>
-            </article>
-        </div>
-        <div className="work-container grid">
-            <article className="work-card">
-            <img
-                src="/assets/mealio.png"
-                alt="Netflix clone"
-                className="work-img"
-            />
-            <h3 className="work-title">
-                Netflix clone
-            </h3>
-            <p className="work-description">
-                A Netflix-inspired movie streaming platform built with React,
-                featuring a modern user interface, movie and TV show browsing
-                dynamic content fetching, and interactive movie previews.
-                Designed to deliver a smooth and engaging streaming experience.
-            </p>
-            <a href="YOUR_GITHUB_PROJECT_LINK" className="work-link">
-                View Project
-                <i className="fa-solid fa-arrow-right work-icon"></i>
-            </a>
-            </article>
-        </div>
-        </div>
+                            <div className="work-image-wrapper">
+                                <img
+                                    src={project.image}
+                                    alt={project.title}
+                                    className="work-img"
+                                />
+
+                                <div className="work-overlay">
+                                    <a
+                                        href={project.github}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="work-preview-link"
+                                    >
+                                        <i className="fa-brands fa-github"></i>
+                                        View Code
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div className="work-content">
+
+                                <span className="work-category">
+                                    {project.category}
+                                </span>
+
+                                <h3 className="work-title">
+                                    {project.title}
+                                </h3>
+
+                                <p className="work-description">
+                                    {project.description}
+                                </p>
+
+                                <div className="work-tech">
+                                    {project.technologies.map((tech) => (
+                                        <span key={tech}>{tech}</span>
+                                    ))}
+                                </div>
+
+                                <a
+                                    href={project.github}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="work-link"
+                                >
+                                    View Project
+                                    <i className="fa-solid fa-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </article>
+                    ))}
+
+                </div>
+
+            </div>
         </section>
     );
 }

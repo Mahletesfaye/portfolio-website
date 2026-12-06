@@ -1210,6 +1210,331 @@ ul {
   transform: translateX(5px);
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ================================
+   PORTFOLIO / MY WORK SECTION
+================================ */
+
+.work {
+    background: #081a35;
+    padding: 100px 0;
+}
+
+.work .container {
+    width: 90%;
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+/* Section Heading */
+
+.work-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.work-subtitle {
+    color: #a78bfa;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.work-heading .section-title {
+    color: #f5f0ea;
+    font-size: 42px;
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.work-heading .section-title span {
+    background: linear-gradient(
+        90deg,
+        #a78bfa,
+        #7c3aed
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.work-intro {
+    color: #a8b5ca;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Project Filters */
+
+.work-filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 45px;
+}
+
+.work-filter {
+    padding: 10px 22px;
+    border: 1px solid #263957;
+    border-radius: 30px;
+    background: #102442;
+    color: #cbd5e1;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.work-filter:hover,
+.work-filter.active-filter {
+    background: linear-gradient(
+        135deg,
+        #7c3aed,
+        #a855f7
+    );
+    border-color: transparent;
+    color: #fff;
+}
+
+/* Project Grid */
+
+.work-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+/* Project Card */
+
+.work-card {
+    background: #102442;
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: transform 0.35s ease,
+                border-color 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.work-card:hover {
+    transform: translateY(-10px);
+    border-color: #8b5cf6;
+    box-shadow: 0 15px 40px rgba(124,58,237,0.18);
+}
+
+/* Project Image */
+
+.work-image-wrapper {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+    background: #172b48;
+}
+
+.work-img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.work-card:hover .work-img {
+    transform: scale(1.08);
+}
+
+/* Image Overlay */
+
+.work-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(5, 15, 35, 0.75);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+
+.work-card:hover .work-overlay {
+    opacity: 1;
+}
+
+.work-preview-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 22px;
+    background: #8b5cf6;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Card Content */
+
+.work-content {
+    padding: 25px;
+}
+
+.work-category {
+    color: #a78bfa;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.work-title {
+    color: #f5f0ea;
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.work-description {
+    color: #a8b5ca;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Technologies */
+
+.work-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.work-tech span {
+    background: rgba(139, 92, 246, 0.12);
+    color: #c4b5fd;
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    border-radius: 5px;
+    padding: 6px 10px;
+    font-size: 11px;
+}
+
+/* Project Link */
+
+.work-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #a78bfa;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: gap 0.3s ease, color 0.3s ease;
+}
+
+.work-link:hover {
+    color: #fff;
+    gap: 16px;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+/* Tablets */
+
+@media screen and (max-width: 1024px) {
+    .work-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .work-image-wrapper {
+        height: 200px;
+    }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 768px) {
+    .work {
+        padding: 75px 0;
+    }
+
+    .work-heading .section-title {
+        font-size: 34px;
+    }
+
+    .work-container {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .work-image-wrapper {
+        height: 230px;
+    }
+
+    .work-content {
+        padding: 22px;
+    }
+}
+
+/* Small Mobile */
+
+@media screen and (max-width: 480px) {
+    .work .container {
+        width: 92%;
+    }
+
+    .work-heading .section-title {
+        font-size: 29px;
+    }
+
+    .work-intro {
+        font-size: 13px;
+    }
+
+    .work-filters {
+        gap: 8px;
+    }
+
+    .work-filter {
+        padding: 8px 13px;
+        font-size: 12px;
+    }
+
+    .work-image-wrapper {
+        height: 190px;
+    }
+}
+
 /* ==============================
    RESPONSIVE DESIGN
 ================================ */
