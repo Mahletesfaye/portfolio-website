@@ -1328,7 +1328,7 @@ ul {
 .work-container {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 28px;
+    gap: 27px;
 }
 
 /* Project Card */
