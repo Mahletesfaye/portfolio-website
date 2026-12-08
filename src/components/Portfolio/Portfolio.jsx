@@ -9,17 +9,17 @@ function Portfolio() {
             description:
                 "A modern food delivery platform featuring restaurant browsing, food categories, shopping cart functionality, and a seamless ordering experience.",
             image: "/assets/mealio.png",
-            github: "YOUR_MEALIO_GITHUB_LINK",
-            demo: "#",
-            technologies: ["React", "CSS", "JavaScript"]
+            github: "https://github.com/Mahletesfaye/Food-Delivery.git",
+            demo: "https://mealiofooddelivery.netlify.app/",
+            technologies: ["HTML", "CSS", "JavaScript"]
         },
         {
-            category: "Frontend Development",
+            category: "API Integration",
             title: "Netflix Clone",
             description:
                 "A movie streaming interface built with React, featuring dynamic movie and TV show browsing, API integration, and interactive movie previews.",
             image: "/assets/netflix.png",
-            github: "YOUR_NETFLIX_GITHUB_LINK",
+            github: "https://github.com/Mahletesfaye/Netflix-clone.git",
             demo: "#",
             technologies: ["React", "TMDB API", "CSS"]
         },
@@ -29,9 +29,9 @@ function Portfolio() {
             description:
                 "An e-commerce frontend inspired by Amazon, featuring product categories, navigation, shopping cart interface, and product browsing.",
             image: "/assets/amazon.png",
-            github: "YOUR_AMAZON_GITHUB_LINK",
+            github: "https://github.com/Mahletesfaye/Amazon-Clone.git",
             demo: "#",
-            technologies: ["React", "CSS", "JavaScript"]
+            technologies: ["React", "CSS", "API Integration"]
         }
     ];
 
@@ -55,12 +55,6 @@ function Portfolio() {
                 <div className="work-filters">
                     <button className="work-filter active-filter">
                         All Projects
-                    </button>
-                    <button className="work-filter">
-                        Web Development
-                    </button>
-                    <button className="work-filter">
-                        React Projects
                     </button>
                 </div>
 
