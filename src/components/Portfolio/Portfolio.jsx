@@ -32,6 +32,16 @@ function Portfolio() {
             github: "https://github.com/Mahletesfaye/Amazon-Clone.git",
             demo: "#",
             technologies: ["React", "CSS", "API Integration"]
+        },
+        {
+            category: "Web Development",
+            title: "E-commerce Website",
+            description:
+                "A modern e-commerce platform with product listings, shopping cart functionality, and a streamlined checkout process.",
+            image: "/assets/ecommerce.png",
+            github: "https://github.com/Mahletesfaye/project-mini--e--commerce-website.git",
+            demo: "#",
+            technologies: ["React", "CSS", "JavaScript"]
         }
     ];
 
