@@ -66,6 +66,9 @@ function Portfolio() {
                     <button className="work-filter active-filter">
                         All Projects
                     </button>
+                    <button className="work-filter active-filter">
+                        upcoming Projects
+                    </button>
                 </div>
 
                 <div className="work-container">

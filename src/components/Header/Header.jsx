@@ -37,11 +37,12 @@ function Header() {
 </button>
       
           <div className="nav-btns">
-            <i class="fa-solid fa-sun change-theme" id='ThemeToggle'></i>
+            <i className="fa-solid fa-sun change-theme" id='ThemeToggle'></i>
 
             <div className="nav-toggle">
-              <i class="fa-solid fa-bars"></i>
+              <i className="fa-solid fa-bars"></i>
             </div>
+          
           </div>
         </div>
       </nav>

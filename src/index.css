@@ -8,6 +8,8 @@
   box-sizing: border-box;
 }
 html {
+  width: 100%;
+  overflow-x: hidden;
   scroll-behavior: smooth;
 }
 body,
@@ -424,7 +426,7 @@ ul {
 
 /* Responsive Profile Image */
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 900px) {
   .home-container {
     grid-template-columns: 1fr;
     row-gap: 3rem;
@@ -1544,7 +1546,6 @@ ul {
   .projects-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
 }
 
 @media screen and (max-width: 600px) {
@@ -1845,8 +1846,9 @@ ul {
 }
 
 .footer {
-  background-color: #0b185b;
+  background-color: #3453dc;
   padding-block: 2rem;
+  color: black;
 }
 .footer-container {
   display: flex;
@@ -1869,7 +1871,7 @@ ul {
   font-weight: semi-bold;
 }
 .footer-copyright span {
-  color: #3c46d2;
+  color: black;
 }
 
 
