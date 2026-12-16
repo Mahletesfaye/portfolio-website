@@ -1,6 +1,33 @@
-import React from 'react'
+
+import React from 'react';
+import emailjs from '@emailjs/browser';
 
 function Contact() {
+
+  // Function to send email
+  const sendEmail = (e) => {
+    e.preventDefault();
+
+    const form = e.currentTarget;
+
+    emailjs.sendForm(
+      'YOUR_SERVICE_ID',
+      'YOUR_TEMPLATE_ID',
+      form,
+      {
+        publicKey: 'YOUR_PUBLIC_KEY',
+      }
+    )
+    .then(() => {
+      alert('Message sent successfully! Thank you for contacting me.');
+      form.reset();
+    })
+    .catch((error) => {
+      console.error('EmailJS Error:', error);
+      alert('Sorry! Failed to send your message. Please try again.');
+    });
+  };
+
   return (
     <section className="contact section" id="contact">
       <div className="contact-container container grid">
@@ -74,16 +101,25 @@ function Contact() {
 
         {/* Right Side - Contact Form */}
         <div className="contact-form-container">
-          <h3 className="contact-form-title">Send Me a Message</h3>
+
+          <h3 className="contact-form-title">
+            Send Me a Message
+          </h3>
+
           <p className="contact-form-text">
             Let's discuss your ideas and create something amazing.
           </p>
 
-          <form className="contact-form">
+          {/* Contact Form */}
+          <form
+            className="contact-form"
+            onSubmit={sendEmail}
+          >
 
             <div className="contact-form-group">
               <input
                 type="text"
+                name="user_name"
                 placeholder="Your Name"
                 required
               />
@@ -92,6 +128,7 @@ function Contact() {
             <div className="contact-form-group">
               <input
                 type="email"
+                name="user_email"
                 placeholder="Your Email"
                 required
               />
@@ -100,6 +137,7 @@ function Contact() {
             <div className="contact-form-group">
               <input
                 type="text"
+                name="subject"
                 placeholder="Subject"
                 required
               />
@@ -107,13 +145,17 @@ function Contact() {
 
             <div className="contact-form-group">
               <textarea
+                name="message"
                 placeholder="Your Message..."
                 rows="5"
                 required
               ></textarea>
             </div>
 
-            <button type="submit" className="contact-button">
+            <button
+              type="submit"
+              className="contact-button"
+            >
               Send Message
               <i className="fa-solid fa-paper-plane"></i>
             </button>
@@ -123,7 +165,7 @@ function Contact() {
 
       </div>
     </section>
-  )
+  );
 }
 
-export default Contact
+export default Contact;

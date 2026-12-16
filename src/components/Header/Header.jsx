@@ -1,6 +1,25 @@
 import React from 'react'
+import React, { useEffect } from 'react'
 
 function Header() {
+  useEffect(() => {
+    const toggleBtn = document.getElementById('ThemeToggle');
+
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', () => {
+        document.body.classList.toggle('dark-theme');
+      });
+    }
+
+    return () => {
+      if (toggleBtn) {
+        toggleBtn.removeEventListener('click', () => {
+          document.body.classList.toggle('dark-theme');
+        });
+      }
+    };
+  }, []);
+
   return (
     <header className="header">
       <nav className="nav container">
