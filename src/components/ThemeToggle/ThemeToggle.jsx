@@ -1,21 +1,17 @@
-
+import React from 'react';
+import ThemeToggle from '../ThemeToggle/ThemeToggle';
 import { useState, useEffect } from "react";
 
 function ThemeToggle() {
-
-  // Store the current theme
   const [theme, setTheme] = useState("dark");
 
-  // Apply the selected theme
   useEffect(() => {
-    if (theme === "light") {
-      document.body.classList.add("light-theme");
-    } else {
-      document.body.classList.remove("light-theme");
-    }
+    document.body.classList.toggle(
+      "light-theme",
+      theme === "light"
+    );
   }, [theme]);
 
-  // Handle theme button click
   const handleThemeToggle = () => {
     setTheme((prevTheme) =>
       prevTheme === "light" ? "dark" : "light"
@@ -24,10 +20,13 @@ function ThemeToggle() {
 
   return (
     <button
+      type="button"
       id="theme-toggle"
       className="theme-toggle"
       onClick={handleThemeToggle}
+      aria-label="Toggle theme"
     >
+      <ThemeToggle />
       <i
         className={
           theme === "light"

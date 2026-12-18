@@ -1,25 +1,7 @@
 import React from 'react'
-import React, { useEffect } from 'react'
+import ThemeToggle from '../ThemeToggle/ThemeToggle';
 
-function Header() {
-  useEffect(() => {
-    const toggleBtn = document.getElementById('ThemeToggle');
-
-    if (toggleBtn) {
-      toggleBtn.addEventListener('click', () => {
-        document.body.classList.toggle('dark-theme');
-      });
-    }
-
-    return () => {
-      if (toggleBtn) {
-        toggleBtn.removeEventListener('click', () => {
-          document.body.classList.toggle('dark-theme');
-        });
-      }
-    };
-  }, []);
-
+function Header(){
   return (
     <header className="header">
       <nav className="nav container">
@@ -57,7 +39,7 @@ function Header() {
       
           <div className="nav-btns">
             <i className="fa-solid fa-sun change-theme" id='ThemeToggle'></i>
-
+              <ThemeToggle />
             <div className="nav-toggle">
               <i className="fa-solid fa-bars"></i>
             </div>
