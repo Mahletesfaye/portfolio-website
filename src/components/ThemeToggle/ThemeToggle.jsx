@@ -1,21 +1,25 @@
-import React from 'react';
-import ThemeToggle from '../ThemeToggle/ThemeToggle';
-import { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
 
 function ThemeToggle() {
-  const [theme, setTheme] = useState("dark");
+  const [theme, setTheme] = useState(() => {
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved) return saved;
+    } catch (e) {}
+    return window.matchMedia("(prefers-color-scheme: light)").matches
+      ? "light"
+      : "dark";
+  });
 
   useEffect(() => {
-    document.body.classList.toggle(
-      "light-theme",
-      theme === "light"
-    );
+    document.body.classList.toggle("light-theme", theme === "light");
+    try {
+      localStorage.setItem("theme", theme);
+    } catch (e) {}
   }, [theme]);
 
   const handleThemeToggle = () => {
-    setTheme((prevTheme) =>
-      prevTheme === "light" ? "dark" : "light"
-    );
+    setTheme((prev) => (prev === "light" ? "dark" : "light"));
   };
 
   return (
@@ -26,14 +30,7 @@ function ThemeToggle() {
       onClick={handleThemeToggle}
       aria-label="Toggle theme"
     >
-      <ThemeToggle />
-      <i
-        className={
-          theme === "light"
-            ? "ri-moon-line"
-            : "ri-sun-line"
-        }
-      ></i>
+      <i className={theme === "light" ? "fa-solid fa-moon" : "fa-solid fa-sun"}></i>
     </button>
   );
 }
