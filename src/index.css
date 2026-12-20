@@ -158,7 +158,7 @@ ul {
   padding-top: 6rem;
 }
 .home-img-wrapper{
-  width: 38rem;
+  width: 100%;
   border-radius: 0.5rem;
   overflow: hidden;
 }

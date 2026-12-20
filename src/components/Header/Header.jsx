@@ -34,11 +34,11 @@ function Header(){
   className="nav-close"
   aria-label="Close menu"
 >
-  <i className="fa-solid fa-xmark"></i>
+  
 </button>
       
           <div className="nav-btns">
-            <i className="fa-solid fa-sun change-theme" id='ThemeToggle'></i>
+            
               <ThemeToggle />
             <div className="nav-toggle">
               <i className="fa-solid fa-bars"></i>
