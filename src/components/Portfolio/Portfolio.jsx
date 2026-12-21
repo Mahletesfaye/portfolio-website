@@ -84,16 +84,19 @@ function Portfolio() {
                                 />
 
                                 <div className="work-overlay">
-                                    <a
-                                        href={project.github}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="work-preview-link"
-                                    >
-                                        <i className="fa-brands fa-github"></i>
-                                        View Code
-                                    </a>
-                                </div>
+
+    {/* GitHub Source Code */}
+    <a
+        href={project.github}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="work-preview-link"
+    >
+        <i className="fa-brands fa-github"></i>
+        View Code
+    </a>
+
+</div>
                             </div>
 
                             <div className="work-content">
@@ -116,15 +119,17 @@ function Portfolio() {
                                     ))}
                                 </div>
 
-                                <a
-                                    href={project.github}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="work-link"
-                                >
-                                    View Project
-                                    <i className="fa-solid fa-arrow-right"></i>
-                                </a>
+                                {project.demo && (
+    <a
+        href={project.demo}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="work-link"
+    >
+        View Project
+        <i className="fa-solid fa-arrow-right"></i>
+    </a>
+)}
 
                             </div>
                         </article>
