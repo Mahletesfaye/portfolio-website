@@ -1,31 +1,46 @@
 
-import React from 'react';
+import React, { useState } from 'react';
 import emailjs from '@emailjs/browser';
 
 function Contact() {
 
+  const [loading, setLoading] = useState(false);
+  const [status, setStatus] = useState('');
+  const [success, setSuccess] = useState(false);
+
   // Function to send email
-  const sendEmail = (e) => {
+  const sendEmail = async (e) => {
     e.preventDefault();
 
     const form = e.currentTarget;
 
-    emailjs.sendForm(
-      'service_672zd5n',
-      'template_dnrcooy',
-      form,
-      {
-        publicKey: '8gN7IQLTwGKB2Emsy',
-      }
-    )
-    .then(() => {
-      alert('Message sent successfully! Thank you for contacting me.');
+    setLoading(true);
+    setStatus('');
+
+    try {
+      await emailjs.sendForm(
+        'service_672zd5n',
+        'template_dnrcooy',
+        form,
+        {
+          publicKey: '8gN7IQLTwGKB2Emsy',
+        }
+      );
+
+      setSuccess(true);
+      setStatus('Your message has been sent successfully!');
+
       form.reset();
-    })
-    .catch((error) => {
+
+    } catch (error) {
       console.error('EmailJS Error:', error);
-      alert('Sorry! Failed to send your message. Please try again.');
-    });
+
+      setSuccess(false);
+      setStatus('Something went wrong. Please try again.');
+
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -152,13 +167,40 @@ function Contact() {
               ></textarea>
             </div>
 
+            {/* Interactive Button */}
             <button
               type="submit"
               className="contact-button"
+              disabled={loading}
             >
-              Send Message
-              <i className="fa-solid fa-paper-plane"></i>
+              {loading ? (
+                <>
+                  Sending...
+                  <i className="fa-solid fa-spinner fa-spin"></i>
+                </>
+              ) : (
+                <>
+                  Send Message
+                  <i className="fa-solid fa-paper-plane"></i>
+                </>
+              )}
             </button>
+
+            {/* Success / Error Message */}
+            {status && (
+              <p
+                className={`contact-status ${
+                  success ? 'success-message' : 'error-message'
+                }`}
+                role="status"
+                aria-live="polite"
+              >
+                <i className={`fa-solid ${
+                  success ? 'fa-circle-check' : 'fa-circle-exclamation'
+                }`}></i>
+                {' '}{status}
+              </p>
+            )}
 
           </form>
         </div>
