@@ -38,8 +38,8 @@ function Header(){
 </button>
       
           <div className="nav-btns">
-            
-              <ThemeToggle />
+            <ThemeToggle />
+              
             <div className="nav-toggle">
               <i className="fa-solid fa-bars"></i>
             </div>

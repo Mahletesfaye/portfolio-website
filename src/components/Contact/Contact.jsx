@@ -11,11 +11,11 @@ function Contact() {
     const form = e.currentTarget;
 
     emailjs.sendForm(
-      'YOUR_SERVICE_ID',
-      'YOUR_TEMPLATE_ID',
+      'service_672zd5n',
+      'template_dnrcooy',
       form,
       {
-        publicKey: 'YOUR_PUBLIC_KEY',
+        publicKey: '8gN7IQLTwGKB2Emsy',
       }
     )
     .then(() => {
