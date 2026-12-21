@@ -8,7 +8,7 @@ function Portfolio() {
             title: "Mealio Food Delivery",
             description:
                 "A modern food delivery platform featuring restaurant browsing, food categories, shopping cart functionality, and a seamless ordering experience.",
-            image: "/assets/mealio.png",
+            image: "/src/assets/mealio-Delivery.png",
             github: "https://github.com/Mahletesfaye/Food-Delivery.git",
             demo: "https://mealiofooddelivery.netlify.app/",
             technologies: ["HTML", "CSS", "JavaScript"]
@@ -18,7 +18,7 @@ function Portfolio() {
             title: "Netflix Clone",
             description:
                 "A movie streaming interface built with React, featuring dynamic movie and TV show browsing, API integration, and interactive movie previews.",
-            image: "/assets/netflix.png",
+            image: "/src/assets/Netflix-clone.png",
             github: "https://github.com/Mahletesfaye/Netflix-clone.git",
             demo: "#",
             technologies: ["React", "TMDB API", "CSS"]
@@ -28,7 +28,7 @@ function Portfolio() {
             title: "Amazon Clone",
             description:
                 "An e-commerce frontend inspired by Amazon, featuring product categories, navigation, shopping cart interface, and product browsing.",
-            image: "/assets/amazon.png",
+            image: "/src/assets/amazon-clone.png",
             github: "https://github.com/Mahletesfaye/Amazon-Clone.git",
             demo: "#",
             technologies: ["React", "CSS", "API Integration"]
@@ -38,7 +38,7 @@ function Portfolio() {
             title: "E-commerce Website",
             description:
                 "A modern e-commerce platform with product listings, shopping cart functionality, and a streamlined checkout process.",
-            image: "/assets/ecommerce.png",
+            image: "/src/assets/e-commerce.png",
             github: "https://github.com/Mahletesfaye/project-mini--e--commerce-website.git",
             demo: "#",
             technologies: ["React", "CSS", "JavaScript"]
