@@ -40,7 +40,16 @@ function Portfolio() {
                 "A modern e-commerce platform with product listings, shopping cart functionality, and a streamlined checkout process.",
             image: "/src/assets/e-commerce.png",
             github: "https://github.com/Mahletesfaye/project-mini--e--commerce-website.git",
-            demo: "#",
+            demo: "https://mini-e-commerce-website-rho.vercel.app/",
+            technologies: ["React", "CSS", "JavaScript"]
+        },
+        {
+            category: "Web Development",
+            title: "SHEba Leathers",
+            description:"Sheba Leathers is a leather goods brand dedicated to crafting stylish, durable, and high-quality leather products that combine timeless elegance with exceptional craftsmanship.",
+            image: "/src/assets/SHEba Leathers.png",
+            github: "https://github.com/Mahletesfaye/SHEba_Leathers.git,
+            demo: "https://sh-eba-leathers.vercel.app/",
             technologies: ["React", "CSS", "JavaScript"]
         }
     ];
