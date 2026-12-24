@@ -31,7 +31,7 @@ function Portfolio() {
             image: "/src/assets/amazon-clone.png",
             github: "https://github.com/Mahletesfaye/Amazon-Clone.git",
             demo: "#",
-            technologies: ["React", "CSS", "API Integration"]
+            technologies: ["React", "CSS"]
         },
         {
             category: "Web Development",
@@ -48,7 +48,7 @@ function Portfolio() {
             title: "SHEba Leathers",
             description:"Sheba Leathers is a leather goods brand dedicated to crafting stylish, durable, and high-quality leather products that combine timeless elegance with exceptional craftsmanship.",
             image: "/src/assets/SHEba Leathers.png",
-            github: "https://github.com/Mahletesfaye/SHEba_Leathers.git,
+            github: "https://github.com/Mahletesfaye/SHEba_Leathers.git",
             demo: "https://sh-eba-leathers.vercel.app/",
             technologies: ["React", "CSS", "JavaScript"]
         }
