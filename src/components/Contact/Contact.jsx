@@ -106,7 +106,7 @@ function Contact() {
                   rel="noopener noreferrer"
                   className="contact-info contact-link"
                 >
-                  Visit My LinkedIn
+                  Mahlet Tesfaye
                 </a>
               </div>
             </div>
