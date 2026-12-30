@@ -143,48 +143,9 @@ ul {
   align-items: center;
   column-gap: 1rem;
 }
-.home{
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  padding-top: 6rem;
-}
-.home-container {
-  width: 100%;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  align-items: center;
-  column-gap: 3rem;
-  padding-top: 6rem;
-}
-.home-img-wrapper{
-  width: 100%;
-  border-radius: 0.5rem;
-  overflow: hidden;
-}
-.section {
-  padding-block: 6rem 4rem;
-}
-.home-title {
-  font-family: 'space Grotesk', sans-serif;
-  font-size: clamp(5rem,8vw,7rem);
-  font-weight: 500;
-  line-height: 0.98;
-  letter-spacing: -3px;
-  margin-bottom: 2rem;
-  color: #e6f1ff;
-}
-.home-job {
-  font-size: h2 font-size;
-  margin-bottom: 1.5rem;
 
-}
-.home-description {
-  font-size: large;
-  line-height: 1.75;
-  max-width: 540px;
-  margin-block: 1.5rem 2rem;
-}
+
+
 
 
 .button,
@@ -219,6 +180,91 @@ ul {
   font-size: 1rem;
 }
 
+
+
+
+
+/* ================================
+   HOME / HERO SECTION
+================================ */
+
+.home {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 6.5rem 0 2rem;
+}
+
+.home-container {
+  width: 100%;
+  max-width: 1320px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  column-gap: 3rem;
+
+  /* Remove unnecessary top spacing */
+  padding-top: 0;
+}
+
+/* Left Content */
+
+.home-data {
+  width: 100%;
+}
+
+.home-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(5rem, 8vw, 7rem);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -3px;
+  margin-bottom: 2rem;
+  color: #e6f1ff;
+}
+
+.home-job {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.home-description {
+  font-size: 1.1rem;
+  line-height: 1.75;
+  max-width: 540px;
+  margin-block: 1.5rem 2rem;
+}
+
+/* Buttons */
+
+.home-data .button,
+.home-data .btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 1.1rem 2rem;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  background: #3B82F6;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.home-data .btn-outline {
+  margin-left: 15px;
+}
+
+.home-data .button:hover,
+.home-data .btn-outline:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(59, 130, 246, 0.3);
+}
+
+/* Right Content */
+
 .home-image-column {
   display: flex;
   align-items: center;
@@ -230,13 +276,13 @@ ul {
 
 .home-img {
   display: block;
-  width: 380px;
-  height: 380px;
+  width: 480px;
+  height: 480px;
   max-width: 100%;
   object-fit: cover;
   object-position: center top;
   border-radius: 50%;
-  border: 4px solid black;
+  border: 4px solid #000;
   box-shadow: 0 0 30px rgba(59, 130, 246, 0.25);
   transition: transform 0.3s ease;
 }
@@ -245,12 +291,14 @@ ul {
   transform: scale(1.03);
 }
 
+/* Social Media Icons */
+
 .home-social {
-  row-gap: 1rem;
   display: flex;
   flex-direction: column;
   gap: 1rem;
 }
+
 .home-social-link {
   color: #8e879e;
   font-size: 1.5rem;
@@ -258,9 +306,21 @@ ul {
 }
 
 .home-social-link:hover {
-  color: #240d68;
+  color: #3B82F6;
   transform: translateY(-3px);
 }
+
+
+
+
+
+
+
+
+
+
+
+
 .About-section {
   min-height: 100vh;
   display: flex;
@@ -427,18 +487,32 @@ ul {
 
 /* Responsive Profile Image */
 
+
 @media screen and (max-width: 900px) {
+
+  .home {
+    min-height: auto;
+    padding: 7rem 0 3rem;
+  }
+
   .home-container {
     grid-template-columns: 1fr;
     row-gap: 3rem;
     text-align: center;
   }
 
+  .home-title {
+    font-size: clamp(3rem, 8vw, 5rem);
+    line-height: 1.1;
+  }
+
+  .home-description {
+    margin-inline: auto;
+  }
+
   .home-image-column {
-    display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
     gap: 1.5rem;
   }
 
@@ -446,28 +520,18 @@ ul {
     width: 280px;
     height: 280px;
     max-width: 85vw;
-    object-fit: cover;
-    margin: 0 auto;
   }
 
   .home-social {
-    display: flex;
     flex-direction: row;
     justify-content: center;
-    align-items: center;
     gap: 1.5rem;
   }
-  .home-content {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-  .home-title {
-    font-size: clamp(3rem, 8vw, 5rem);
-    line-height: 1.1;
 
 }
-}
+
+  
+
 
 /* SERVICES */
 
