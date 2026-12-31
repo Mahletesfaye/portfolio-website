@@ -39,6 +39,30 @@ body {
   z-index: 1000;
 }
 
+
+.header {
+    flex-wrap: wrap;
+    border-bottom: 1px solid transparent;
+    transition: background 0.3s ease;
+}
+header.scrolled .nav ,
+body:not(:has(.hero)) .bar,
+.bar:has(#menu.open) {
+    background: transparent;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: rgb(145, 11, 23);
+    border-bottom-color: rgba(164, 25, 25, 0.12);
+}
+
+
+
+
+
+
+
+
+
+
 /* Container */
 .container {
   
